@@ -1,0 +1,25 @@
+{
+  "name": "workspace",
+  "version": "1.0.0",
+  "description": "BoardGameGeek board game catalog with table filters",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "test": "node -e \"console.log('No tests configured')\""
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/crincum/boardgames_for_kids.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/crincum/boardgames_for_kids/issues"
+  },
+  "homepage": "https://github.com/crincum/boardgames_for_kids#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
